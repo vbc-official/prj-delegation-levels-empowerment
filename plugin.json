@@ -1,0 +1,17 @@
+{
+  "name": "prj-delegation-levels-empowerment",
+  "displayName": "Delegating Clearly Using Autonomy Levels Instead of Micromanaging (Ủy quyền rõ ràng theo cấp độ tự chủ thay vì quản lý vi mô)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-delegation-levels-empowerment",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Delegating Clearly Using Autonomy Levels Instead of Micromanaging | Ủy quyền rõ ràng theo cấp độ tự chủ thay vì quản lý vi mô - Giúp quản lý bàn giao kết quả mạch lạc bằng các cấp độ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-delegation-levels-empowerment (Ủy quyền rõ ràng theo cấp độ tự chủ thay vì quản lý vi mô) to my current task",
+    "Validate inputs and checklist for prj-delegation-levels-empowerment"
+  ]
+}
